@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Официальная страница поддержки SNT App (Моё СНТ) для пользователей iOS."
+    />
+    <title>SNT App Support</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-a" aria-hidden="true"></div>
+    <div class="bg-orb orb-b" aria-hidden="true"></div>
+    <div class="bg-orb orb-c" aria-hidden="true"></div>
+
+    <header class="hero container reveal" style="--delay: 0.05s">
+      <p class="eyebrow">Apple Support • SNT App</p>
+      <h1>Поддержка пользователей SNT App</h1>
+      <p class="hero-copy">
+        Помогаем по входу, аккаунтам, работе с новостями, голосованиями,
+        членством и техническим вопросам мобильного приложения «Моё СНТ».
+      </p>
+      <div class="hero-actions">
+        <a
+          class="btn btn-primary"
+          href="mailto:Bryuggeman.dev@icloud.com?subject=SNT%20App%20Support"
+          >Написать в поддержку</a
+        >
+        <a class="btn btn-secondary" href="#faq">Открыть FAQ</a>
+      </div>
+      <ul class="hero-metrics">
+        <li>
+          <span class="metric-label">Канал связи</span>
+          <strong>Bryuggeman.dev@icloud.com</strong>
+        </li>
+        <li>
+          <span class="metric-label">Средний ответ</span>
+          <strong>до 24 часов</strong>
+        </li>
+        <li>
+          <span class="metric-label">Обновлено</span>
+          <strong id="last-updated">-</strong>
+        </li>
+      </ul>
+    </header>
+
+    <main class="container">
+      <section class="cards reveal" style="--delay: 0.1s">
+        <article class="card">
+          <h2>Вход и аккаунт</h2>
+          <p>
+            Если не приходит код подтверждения, не получается войти или есть
+            сложности с профилем.
+          </p>
+          <p class="card-note">Тема письма: Account / Login</p>
+        </article>
+
+        <article class="card">
+          <h2>Ошибки в приложении</h2>
+          <p>
+            Падения, бесконечная загрузка, проблемы с новостями, картой или
+            голосованиями.
+          </p>
+          <p class="card-note">Тема письма: Bug Report</p>
+        </article>
+
+        <article class="card">
+          <h2>Удаление данных</h2>
+          <p>
+            Запрос на удаление аккаунта и связанных данных обрабатывается через
+            поддержку.
+          </p>
+          <p class="card-note">Тема письма: Delete Account</p>
+        </article>
+      </section>
+
+      <section class="layout reveal" style="--delay: 0.15s">
+        <article class="panel">
+          <h2>Как оформить обращение</h2>
+          <ol class="timeline">
+            <li>
+              <span>1</span>
+              <p>Опишите проблему и укажите ваш e-mail, привязанный к профилю.</p>
+            </li>
+            <li>
+              <span>2</span>
+              <p>Добавьте модель iPhone, версию iOS и версию приложения.</p>
+            </li>
+            <li>
+              <span>3</span>
+              <p>Приложите скриншоты или короткое видео, если есть визуальная ошибка.</p>
+            </li>
+          </ol>
+        </article>
+
+        <article class="panel panel-accent">
+          <h2>Запрос на удаление аккаунта</h2>
+          <p>
+            Отправьте письмо на
+            <a href="mailto:Bryuggeman.dev@icloud.com">Bryuggeman.dev@icloud.com</a>
+            с темой <strong>Delete Account</strong>.
+          </p>
+          <ul class="checklist">
+            <li>Укажите e-mail аккаунта в SNT App.</li>
+            <li>Подтвердите, что удаление необратимо.</li>
+            <li>Срок обработки запроса: до 30 дней.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="faq" class="faq reveal" style="--delay: 0.2s">
+        <h2>Частые вопросы</h2>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Почему не приходит код подтверждения на e-mail?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Проверьте папки «Спам» и «Промоакции». Если письма нет более 10
+              минут, напишите в поддержку и укажите e-mail регистрации.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Что приложить для диагностики ошибки?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Нужны скриншоты экрана, шаги воспроизведения, модель устройства,
+              версия iOS и время возникновения проблемы.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            За сколько вы отвечаете?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Обычно в течение 24 часов в рабочие дни. Сложные случаи могут
+              занять больше времени, но мы всегда подтверждаем получение запроса.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="meta reveal" style="--delay: 0.25s">
+        <h2>Информация для App Store Review</h2>
+        <ul>
+          <li>Product: SNT App (Моё СНТ)</li>
+          <li>Support contact: Bryuggeman.dev@icloud.com</li>
+          <li>Support languages: Russian (RU), English (EN)</li>
+          <li>Category: Community / Utility</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer container reveal" style="--delay: 0.3s">
+      <p>© <span id="year"></span> SNT App Support</p>
+      <a href="mailto:Bryuggeman.dev@icloud.com">Bryuggeman.dev@icloud.com</a>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
