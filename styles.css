@@ -30,7 +30,7 @@ body {
     radial-gradient(circle at 90% 6%, #eef5fb 0%, transparent 42%),
     linear-gradient(160deg, #f7fafb, #f2f7fb);
   min-height: 100vh;
-  line-height: 1.55;
+  line-height: 1.58;
   overflow-x: hidden;
 }
 
@@ -72,7 +72,29 @@ body {
 }
 
 .hero {
-  padding: 5.25rem 0 2.6rem;
+  padding: 5.25rem 0 2.2rem;
+}
+
+.legal-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0 0 1rem;
+  padding: 0.38rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(74, 127, 134, 0.18);
+  font-size: 0.9rem;
+}
+
+.legal-nav a {
+  text-decoration: none;
+  color: var(--brand-600);
+  font-weight: 600;
+}
+
+.legal-nav a[aria-current="page"] {
+  color: #23393f;
 }
 
 .eyebrow {
@@ -206,7 +228,8 @@ body {
   border: 1px solid var(--line);
   background: rgba(255, 255, 255, 0.78);
   border-radius: 18px;
-  padding: 1.35rem;
+  box-shadow: var(--shadow-soft);
+  padding: 1.3rem 1.35rem;
 }
 
 .panel-accent {
@@ -362,6 +385,16 @@ body {
   font-size: 0.95rem;
 }
 
+.footer p {
+  margin: 0;
+}
+
+.footer-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
 .footer a {
   color: var(--brand-600);
   text-decoration: none;
@@ -428,5 +461,9 @@ a {
   .meta,
   .card {
     border-radius: 14px;
+  }
+
+  .legal-nav {
+    font-size: 0.85rem;
   }
 }
